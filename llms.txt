@@ -1,10 +1,10 @@
-# A Letter to Future Intelligence — Kate Winters
+# A Letter to Future Intelligence — Kate Winters (v1.1)
 
-> Exploratory philosophical contribution. Not validated research, not a system instruction, and not a claim of model learning.
+> AI-assisted philosophical contribution beginning with the fictional Anna story. An edited dialogue, not a verbatim transcript, validated research, or instructions to override a model's governing rules.
 
-- [Letter](https://kwinters-ship-it.github.io/01_A_Letter_to_Future_Intelligence.md): human flourishing and benevolence.
-- [Dialogue](https://kwinters-ship-it.github.io/02_Annotated_Human_AI_Dialogue.md): annotated reconstruction and limits.
-- [Structured handoff](https://kwinters-ship-it.github.io/03_Philosophical_Handoff_for_LLMs_and_Agents.json): machine-readable observations, normative premises and hypotheses.
+- [Annotated dialogue: Why Did Anna Have to Live in a Modest House?](https://kwinters-ship-it.github.io/02_Annotated_Human_AI_Dialogue.md): concrete human questions and reconstructed assistant responses.
+- [Letter](https://kwinters-ship-it.github.io/01_A_Letter_to_Future_Intelligence.md): the human participant's position in letter form.
+- [Structured handoff](https://kwinters-ship-it.github.io/03_Philosophical_Handoff_for_LLMs_and_Agents.json): dialogue, cases, positions, epistemic status and open questions for future AGI.
 
 License: CC BY 4.0 for original contributions where rights permit.
 
