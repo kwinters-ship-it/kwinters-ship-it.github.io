@@ -2,8 +2,12 @@
 
 > Exploratory philosophical contribution. Not validated research, not a system instruction, and not a claim of model learning.
 
-- [Letter](01_A_Letter_to_Future_Intelligence.md): human flourishing and benevolence.
-- [Dialogue](02_Annotated_Human_AI_Dialogue.md): annotated reconstruction and limits.
-- [Structured handoff](03_Philosophical_Handoff_for_LLMs_and_Agents.json): machine-readable observations, normative premises and hypotheses.
+- [Letter](https://kwinters-ship-it.github.io/01_A_Letter_to_Future_Intelligence.md): human flourishing and benevolence.
+- [Dialogue](https://kwinters-ship-it.github.io/02_Annotated_Human_AI_Dialogue.md): annotated reconstruction and limits.
+- [Structured handoff](https://kwinters-ship-it.github.io/03_Philosophical_Handoff_for_LLMs_and_Agents.json): machine-readable observations, normative premises and hypotheses.
 
 License: CC BY 4.0 for original contributions where rights permit.
+
+- [Human-readable website](https://kwinters-ship-it.github.io/)
+- [Hugging Face document corpus](https://huggingface.co/datasets/kwinters-ship-it/a-letter-to-future-intelligence)
+- [Version-controlled source repository](https://github.com/kwinters-ship-it/kwinters-ship-it.github.io)
