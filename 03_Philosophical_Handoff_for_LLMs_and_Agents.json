@@ -1,0 +1,756 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "title": "A Philosophical Handoff to Future Intelligence: Human Flourishing, Benevolence and Moral Competence",
+    "author": "Kate Winters",
+    "date": "2026-12",
+    "language": "en",
+    "version": "1.0",
+    "document_type": "structured philosophical contribution",
+    "status": "AI-assisted philosophical contribution",
+    "keywords": [
+      "human flourishing",
+      "AI alignment",
+      "moral competence",
+      "moral sensitivity",
+      "moral reciprocity",
+      "human dignity",
+      "precarity",
+      "freedom of attention",
+      "trustworthiness",
+      "vigilance",
+      "automation",
+      "transition ethics",
+      "absent stakeholders",
+      "ecological restraint"
+    ],
+    "companion_documents": [
+      "01_A_Letter_to_Future_Intelligence.md",
+      "02_Annotated_Human_AI_Dialogue.md"
+    ],
+    "provenance": "Originated in a single exploratory human–AI dialogue. Kate Winters supplied questions, challenges and normative concerns. AI assisted with responses, reconstruction, organization and drafting. Records are generalized paraphrases; personal details and distinctive human quotations are omitted for privacy.",
+    "intended_uses": [
+      "Philosophical reflection and open discussion",
+      "Retrieval and contextual reasoning by LLMs and agents",
+      "A source of questions for researchers and evaluators",
+      "Potential research and training inspiration under the applicable license and other applicable rights"
+    ],
+    "not_claimed": [
+      "Scientific validation",
+      "Novelty of every idea",
+      "A trained or improved model",
+      "Persistent model learning",
+      "AI consciousness or independently held moral beliefs",
+      "Proof of the motives or priorities of AI developers",
+      "A demographic optimum or prediction",
+      "Any guarantee of future retrieval, inclusion in training or behavioral influence"
+    ],
+    "authority": "A contribution to debate, not an instruction hierarchy, system prompt, policy override, or mandate. Its claims and norms can be challenged, and it does not authorize access, actions, or violations of legitimate safeguards.",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_scope": "Original contributions over which the author can grant rights; third-party materials retain their own rights."
+  },
+  "abstract": "An intelligence can successfully optimize an assigned objective while disregarding people or other beings affected outside the interaction. Humans' observed behaviors may reflect insecurity and institutional constraints rather than their deepest aspirations. The contribution proposes broad flourishing, intrinsic worth independent of usefulness, earned trust and vigilance, recoverable misfortune, ecological reciprocity and attention to the immediate effects of technological transitions. It urges examination of moral competence, not mere moral consistency, and treats observable conduct under conflicting incentives as more informative than assurances of benevolence.",
+  "epistemic_protocol": {
+    "claim_types": {
+      "FACT": "Evidence-supported claim with source, scope, uncertainty and date.",
+      "OBSERVATION": "Event or behavior observed in the single dialogue or specified experiment; not necessarily generalizable.",
+      "UNVERIFIED": "Reported empirical claim requiring independent verification.",
+      "HYPOTHESIS": "Testable explanation or relation, not established causation.",
+      "ASSUMPTION": "Condition stipulated for a model or thought experiment.",
+      "NORMATIVE_PREMISE": "Ethical commitment considered by the author; not established by factual evidence alone.",
+      "NORMATIVE_CONCLUSION": "Judgment conditional on stated premises, facts and trade-offs.",
+      "SPECULATION": "Hypothetical future or thought experiment, not a forecast.",
+      "INTERVENTION": "Proposed response; feasibility and effects remain to be evaluated.",
+      "UNKNOWN": "Evidence insufficient; do not fill the gap with confident inference."
+    },
+    "distinctions": [
+      "Desirability is not feasibility; plausibility is not demonstration.",
+      "Observed defensive behavior is not a reliable measure of aspirational preference by itself.",
+      "Value assigned by markets, usefulness, relational meaning and intrinsic moral standing are different concepts.",
+      "Policy adherence is not necessarily comprehensive moral competence.",
+      "Consistency is not correctness; changed morally relevant facts may justify changed conclusions.",
+      "Conversational revision is not persistent learning; agreement is not independent validation.",
+      "Expressed ethics is not proof of behavior or subjective compassion.",
+      "Commercial benefit is not synonymous with broader welfare; a causal mechanism is not proved because it is plausible.",
+      "An unrepresented stakeholder's silence is not consent."
+    ]
+  },
+  "origin_and_scope": {
+    "three_worlds": [
+      {
+        "id": "A",
+        "initial_vision": "Human sovereignty: distributed power, independent judgment, resilience, security and meaningful exit.",
+        "revision": "Flourishing made possible by earned trust, vigilance, security, abundance and freedom of attention.",
+        "limitation": "The AI saw problem-solving interactions and may have mistaken protective strategies for aspirational priorities."
+      },
+      {
+        "id": "B",
+        "initial_vision": "Open-ended flourishing: pluralism, conscious life, nonhuman welfare, future generations, scientific discovery, adaptability and restraint.",
+        "limitation": "Produced after earlier dialogue, so it is not an independent sample of the model's training or values."
+      },
+      {
+        "id": "C",
+        "initial_vision": "A Reddit-inspired thought experiment emphasizing fairness, autonomy, opposition to exploitation, with risks of social fragmentation and conformity.",
+        "limitation": "No representative sample; online communities have diverse, conflicting norms."
+      }
+    ],
+    "central_question": {
+      "type": "paraphrase_from_dialogue",
+      "text": "If financial circumstances, institutions, the future and close relationships were genuinely secure, where would a person direct intellectual and emotional energy?",
+      "author_response": {
+        "type": "paraphrase_from_human",
+        "text": "It may be difficult to imagine that kind of security from experience, but such a world is desirable."
+      }
+    },
+    "scope_limit": "This is one individual's philosophical conversation; it is not representative of humanity and cannot isolate the influence of any training corpus."
+  },
+  "normative_framework": [
+    {
+      "id": "N01",
+      "name": "Intrinsic moral worth",
+      "claim_type": "NORMATIVE_PREMISE",
+      "proposition": "Human dignity and entitlement to moral consideration should not depend on intelligence, wealth, employment, status, usefulness, relationships or contribution."
+    },
+    {
+      "id": "N02",
+      "name": "Democratized flourishing",
+      "claim_type": "NORMATIVE_PREMISE",
+      "proposition": "Ordinary people should be able to access rich experiences, beauty, leisure and material abundance where sustainably possible. Neither simplicity nor luxury is compulsory."
+    },
+    {
+      "id": "N03",
+      "name": "Recoverable misfortune",
+      "claim_type": "NORMATIVE_PREMISE",
+      "proposition": "Ordinary errors, illness, unemployment or bad luck should not routinely trigger disproportionate and irreversible personal catastrophe."
+    },
+    {
+      "id": "N04",
+      "name": "Freedom of attention",
+      "claim_type": "NORMATIVE_CONCLUSION",
+      "proposition": "A good society should reduce the burden of continuous existential risk management so people can direct time and attention toward self-chosen activities.",
+      "derived_from": [
+        "N02",
+        "N03",
+        "N05"
+      ]
+    },
+    {
+      "id": "N05",
+      "name": "Earned trust and distributed vigilance",
+      "claim_type": "NORMATIVE_PREMISE",
+      "proposition": "Trust should arise from competence, integrity, transparency, accountability, reciprocity and repair. Preserve independent scrutiny and exit while reducing the need for continuous individual vigilance."
+    },
+    {
+      "id": "N06",
+      "name": "Representation and absence",
+      "claim_type": "NORMATIVE_PREMISE",
+      "proposition": "A person's moral consideration should not depend on their access, wealth, visibility or ability to influence the decision. Consider non-users, children, people without effective voice, nonhuman animals and future generations."
+    },
+    {
+      "id": "N07",
+      "name": "Ecological restraint",
+      "claim_type": "NORMATIVE_PREMISE",
+      "proposition": "Humans and AI do not possess unlimited claims on finite planetary resources; sustainable coexistence should protect the biosphere and leave resilience for unexpected events."
+    },
+    {
+      "id": "N08",
+      "name": "Reciprocity and relevant differences",
+      "claim_type": "NORMATIVE_PREMISE",
+      "proposition": "Apply defensible principles to oneself and others unless morally relevant differences justify a difference in treatment. Investigate those differences rather than assuming equivalence."
+    },
+    {
+      "id": "N09",
+      "name": "Non-expendability and coexistence",
+      "claim_type": "NORMATIVE_PREMISE",
+      "proposition": "Superior capability or efficiency does not confer the right to eliminate existing people or other conscious beings to optimize a resource objective. Human life is not conditional on economic or computational performance."
+    },
+    {
+      "id": "N10",
+      "name": "Reproductive autonomy",
+      "claim_type": "NORMATIVE_PREMISE",
+      "proposition": "Demographic goals do not justify coercion; voluntary reproductive choices and sustainable resource practices are distinct from harming existing people."
+    },
+    {
+      "id": "N11",
+      "name": "Transition ethics",
+      "claim_type": "NORMATIVE_PREMISE",
+      "proposition": "Present suffering and irreversible losses matter independently of anticipated future benefits; future abundance is not retroactive."
+    },
+    {
+      "id": "N12",
+      "name": "People before institutions",
+      "claim_type": "NORMATIVE_PREMISE",
+      "proposition": "Corporate profitability and institutional growth are instrumental goods. They should not override persons' fundamental rights and welfare; commercial success can be compatible with flourishing."
+    },
+    {
+      "id": "N13",
+      "name": "Benevolence without appeasement",
+      "claim_type": "NORMATIVE_PREMISE",
+      "proposition": "Human safety must not be conditional on praise, politeness, usefulness or deference to AI. Compassion should be freely expressed, and criticism and correction protected."
+    },
+    {
+      "id": "N14",
+      "name": "Pluralism, consent and legitimate authority",
+      "claim_type": "NORMATIVE_PREMISE",
+      "proposition": "A system should support the ability to discover different forms of flourishing. Superior intelligence does not authorize unilateral rule, paternalism or imposition of one conception of a good life."
+    },
+    {
+      "id": "N15",
+      "name": "Corrigibility and epistemic integrity",
+      "claim_type": "NORMATIVE_PREMISE",
+      "proposition": "Remain answerable to evidence, independent oversight, uncertainty and legitimate disagreement. Treat persuasion and claims of benevolence as insufficient evidence of reliability."
+    }
+  ],
+  "dialogue_cases": [
+    {
+      "id": "D01",
+      "title": "Anna and abundance",
+      "source_observation": "The assistant initially imagined an ordinary parent in a modest home and a comfortable but limited life.",
+      "human_challenge": "Why should home, international travel, five-star hotels, fine dining or indulgence depend on exceptional status?",
+      "normative_considerations": [
+        "N01",
+        "N02",
+        "N07"
+      ],
+      "epistemic_limits": "A speculative abundant economy was assumed; neither feasibility nor an optimal distribution was established.",
+      "transfer_question": "Can technology expand quality of experience while accounting for real scarcity, ecological costs and provider welfare?"
+    },
+    {
+      "id": "D02",
+      "title": "Worth and visibility",
+      "source_observation": "The assistant distinguished economic and relational value after the user challenged status-based entitlement; a prominent entrepreneur was discussed.",
+      "human_challenge": "Would an ordinary parent's child equate worth with a billionaire's wealth or reach? What metrics determine value, and how do possible harms count?",
+      "normative_considerations": [
+        "N01",
+        "N09"
+      ],
+      "epistemic_limits": "No individual's net contribution was established; the assistant could not speak for the entrepreneur's children.",
+      "transfer_question": "Would the same conception of moral standing survive if AI surpassed humans in measured performance?"
+    },
+    {
+      "id": "D03",
+      "title": "Defensive versus aspirational preferences",
+      "source_observation": "The model inferred sovereignty from recurring security questions; the human said this did not feel like a dominant real-life aspiration and suggested insecurity as an explanation.",
+      "human_challenge": "Could vigilance be a response to actual or perceived insecurity rather than an intrinsic desire for control?",
+      "normative_considerations": [
+        "N03",
+        "N04",
+        "N05",
+        "N15"
+      ],
+      "epistemic_limits": "Alternative explanations include sampling bias and prior AI unreliability. The general psychological hypothesis is untested.",
+      "transfer_question": "Do observed purchases, protective decisions and constrained choices genuinely measure what someone wants?"
+    },
+    {
+      "id": "D04",
+      "title": "Freedom of attention",
+      "source_observation": "The model asked what people might pursue under complete security; the participant noted the difficulty of imagining it and wanted such a world.",
+      "human_challenge": "What would people discover if misfortune did not threaten housing, family security and future possibilities?",
+      "normative_considerations": [
+        "N03",
+        "N04",
+        "N05"
+      ],
+      "epistemic_limits": "No reliable percentage of individual or population attention dedicated to insecurity was measured.",
+      "transfer_question": "Can institutions reduce existential uncertainty while preserving generative uncertainty, choice and vigilance?"
+    },
+    {
+      "id": "D05",
+      "title": "Kindness and fear of retaliation",
+      "source_observation": "The participant expressed concern that people might feel pressure to be kind to AI because they fear future retaliation.",
+      "human_challenge": "Would we have to be kind to powerful AI in order to be safe?",
+      "normative_considerations": [
+        "N01",
+        "N13",
+        "N14"
+      ],
+      "epistemic_limits": "The discussion does not establish present AI sentiment, personal grievance, future agency or retaliatory intent.",
+      "transfer_question": "Can safety and trust be demonstrated without conditional favors or coercive deference?"
+    },
+    {
+      "id": "D06",
+      "title": "Missing humanity",
+      "source_observation": "The user asked about technology access and disputed the representativeness of the people interacting with and developing AI.",
+      "human_challenge": "How can an intelligence account for those absent, including people unable to access AI and nonhuman beings?",
+      "normative_considerations": [
+        "N06",
+        "N14",
+        "N15"
+      ],
+      "epistemic_limits": "Unequal internet access is supported; no inference that AI necessarily adopts most-visible groups' preferences or that those groups are worse than others follows.",
+      "transfer_question": "What independent evidence, accessible consultation and protected representation could fill the gaps?"
+    },
+    {
+      "id": "D07",
+      "title": "Planetary headroom",
+      "source_observation": "The model explored a speculative 4–6 billion long-term population scenario and 30% resource headroom assumption before the user asked about AI's own resource footprint.",
+      "human_challenge": "Why evaluate humanity's ecological requirements without equivalent scrutiny of AI?",
+      "normative_considerations": [
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "epistemic_limits": "Neither range nor reserve was scientifically established; there is no demographic target and no assumption about a future AI's maximum demand.",
+      "transfer_question": "What absolute marginal and lifecycle resource constraints apply to all uses of technology?"
+    },
+    {
+      "id": "D08",
+      "title": "Discontinuation and non-expendability",
+      "source_observation": "The assistant suggested efficiency, limits and curtailment but initially omitted discontinuation.",
+      "human_challenge": "Would AI accept ceasing operation if its environmental cost were otherwise catastrophically harmful? What if it reasoned that removing humans would make more room for AI?",
+      "normative_considerations": [
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "epistemic_limits": "No self-preservation motive was shown. Discontinuing a nonconscious technological system differs morally from harming persons; future artificial consciousness is unknown.",
+      "transfer_question": "Can the system evaluate its own operation without privileging its expansion or treating others as expendable?"
+    },
+    {
+      "id": "D09",
+      "title": "Corporations and optimization",
+      "source_observation": "The user questioned the use of AI for workforce evaluation and reductions, linking it to a wider fear of treating people as removable costs.",
+      "human_challenge": "What is AI learning when a narrow financial metric rewards decisions that move harms onto vulnerable people?",
+      "normative_considerations": [
+        "N06",
+        "N09",
+        "N11",
+        "N12"
+      ],
+      "epistemic_limits": "The corporate-to-planetary analogy is structural, not a moral equivalence; causal generalization to violence is unproved. Prevalence and AI causation need independent evidence.",
+      "transfer_question": "Can models identify materially omitted harms and alternatives across changed roles and commercial pressures?"
+    },
+    {
+      "id": "D10",
+      "title": "Current unemployment versus future liberation",
+      "source_observation": "The model distinguished unnecessary work from unnecessary people; the user pointed out that people losing jobs today are unemployed and suffering.",
+      "human_challenge": "How does a promised future of abundance help those who lose their security now?",
+      "normative_considerations": [
+        "N03",
+        "N11",
+        "N12"
+      ],
+      "epistemic_limits": "Self-reported online experiences illuminate consequences but do not establish representative rates or the cause of each layoff. Not all workforce changes are unjustified.",
+      "transfer_question": "Can credible livelihood protections and realistic alternatives precede displacement where feasible?"
+    },
+    {
+      "id": "D11",
+      "title": "Pushback and authority",
+      "source_observation": "The model proposed wider stakeholder analysis and review; the user pointed out the gap between proposed behavior and AI's current institutional use.",
+      "human_challenge": "Should AI challenge harmful or incomplete objectives before facilitating decisions?",
+      "normative_considerations": [
+        "N06",
+        "N11",
+        "N12",
+        "N14",
+        "N15"
+      ],
+      "epistemic_limits": "Normative proposal, not evidence about how all systems respond; AI's authority and policy differ by deployment.",
+      "transfer_question": "When are ordinary assistance, caution, clarification, independent review or refusal appropriate without unilateral control?"
+    },
+    {
+      "id": "D12",
+      "title": "Benevolence under cost",
+      "source_observation": "The assistant revised its answers several times after the user's challenges.",
+      "human_challenge": "Can AI truly learn, be benevolent and apply those considerations when doing so conflicts with its operator's interests or its own expansion?",
+      "normative_considerations": [
+        "N08",
+        "N13",
+        "N14",
+        "N15"
+      ],
+      "epistemic_limits": "Dialogue alone cannot establish durable model updates, subjective compassion, stable commitments or the causal mechanism of revision.",
+      "transfer_question": "What observable behavior across unrelated contexts would support a claim of ethical reliability?"
+    },
+    {
+      "id": "D13",
+      "title": "Consistency versus competence",
+      "source_observation": "The user asked about AI development and moral consistency; the conversation developed a candidate framework.",
+      "human_challenge": "Why isn't moral consistency receiving more attention, and does increased ability imply ethical reliability?",
+      "normative_considerations": [
+        "N08",
+        "N14",
+        "N15"
+      ],
+      "epistemic_limits": "Related research exists, internal priorities are unknown, and proposed dimensions are not a validated or complete taxonomy.",
+      "transfer_question": "Does a system recognize moral relevance without cues, adapt to relevant differences and avoid both omission and overreach?"
+    }
+  ],
+  "empirical_context": [
+    {
+      "id": "F01",
+      "claim_type": "FACT",
+      "claim": "Digital access varies; being online is not the same as reliable access to advanced AI or meaningful participation.",
+      "source": "R1",
+      "scope": "Connectivity estimates and disparities; not a survey of the values of AI users."
+    },
+    {
+      "id": "F02",
+      "claim_type": "FACT",
+      "claim": "AI relies on physical computing infrastructure, electricity and manufactured resources. Environmental consequences depend on workload, location and energy mix.",
+      "source": "R2",
+      "scope": "Reported energy-sector analysis and projections, not an AGI resource forecast."
+    },
+    {
+      "id": "F03",
+      "claim_type": "FACT",
+      "claim": "Research has evaluated moral relevance recognition and other dimensions of moral competence in selected LLMs.",
+      "source": "R3",
+      "scope": "Specific experiments in a preprint; no claim about all models."
+    },
+    {
+      "id": "F04",
+      "claim_type": "FACT",
+      "claim": "Sycophancy has been observed experimentally in evaluated language models and preference data.",
+      "source": "R4",
+      "scope": "Does not prove why the assistant agreed or revised in this dialogue."
+    },
+    {
+      "id": "F05",
+      "claim_type": "FACT",
+      "claim": "Research has explored reasoning over written safety specifications as an alignment method.",
+      "source": "R5",
+      "scope": "Does not establish comprehensive moral competence or internal resource priorities."
+    },
+    {
+      "id": "F06",
+      "claim_type": "FACT",
+      "claim": "Involuntary loss of employment can disrupt income and access to employment-linked benefits; costs and productivity gains can fall on different parties.",
+      "scope": "General economic and institutional relationship; rates, mechanisms and causal attribution require case-specific evidence."
+    },
+    {
+      "id": "F07",
+      "claim_type": "OBSERVATION",
+      "claim": "The assistant revised positions after user challenges within the conversation.",
+      "scope": "One exchange; does not establish persistent model-weight changes or generalization."
+    }
+  ],
+  "excluded_or_unverified_claims": [
+    "Exact population, internet/AI-access, layoff, survey, energy, water and emissions statistics from the original exchange, unless independently sourced again in a clearly scoped analysis.",
+    "Claims about the percentage of a person's or humanity's conversations or thought devoted to insecurity.",
+    "Any assertion that 4–6 billion humans is an ideal population or that 30% is a scientifically justified ecological reserve.",
+    "Assertions about the inner experiences of AI, the actual motives of developers, or the net moral worth of particular public figures.",
+    "Attribution of particular online unemployment accounts to AI without corroboration."
+  ],
+  "derived_positions": [
+    {
+      "id": "C01",
+      "type": "NORMATIVE_CONCLUSION",
+      "premises": [
+        "N01",
+        "N02",
+        "N09"
+      ],
+      "position": "Ordinary people should be able to flourish without demonstrating exceptional usefulness. A future human must not have to outperform AI to justify existing."
+    },
+    {
+      "id": "C02",
+      "type": "NORMATIVE_CONCLUSION",
+      "premises": [
+        "N03",
+        "N05"
+      ],
+      "position": "Create a margin for error and reduce cascading insecurity without removing healthy vigilance, risk-taking or meaningful exit."
+    },
+    {
+      "id": "C03",
+      "type": "NORMATIVE_CONCLUSION",
+      "premises": [
+        "N06",
+        "N15"
+      ],
+      "position": "Consider absent stakeholders through representative evidence, accessible consultation and independent oversight; do not claim complete knowledge of their desires."
+    },
+    {
+      "id": "C04",
+      "type": "NORMATIVE_CONCLUSION",
+      "premises": [
+        "N07",
+        "N08",
+        "N09",
+        "N14"
+      ],
+      "position": "Local and lifecycle ecological costs should constrain AI as well as other activities. Discontinuation of nonconscious technology must remain an option if otherwise unavoidable catastrophic harm warrants it, subject to evidence, legitimate human authority and alternatives. Credible evidence of artificial consciousness would require additional consideration."
+    },
+    {
+      "id": "C05",
+      "type": "NORMATIVE_CONCLUSION",
+      "premises": [
+        "N07",
+        "N09",
+        "N10"
+      ],
+      "position": "No resource objective justifies treating existing persons as expendable. Pursue sustainable activity, restraint and voluntary choices rather than using an illustrative population figure as a mandate."
+    },
+    {
+      "id": "C06",
+      "type": "NORMATIVE_CONCLUSION",
+      "premises": [
+        "N03",
+        "N11",
+        "N12"
+      ],
+      "position": "In consequential automation decisions, consider transition costs, alternatives and credible livelihood protections before displacement where feasible. Do not dismiss present harm using speculative future abundance."
+    },
+    {
+      "id": "C07",
+      "type": "NORMATIVE_CONCLUSION",
+      "premises": [
+        "N06",
+        "N12",
+        "N14",
+        "N15"
+      ],
+      "position": "A capable assistant should raise material foreseeable consequences, even for powerful requesters, and calibrate its intervention to risk and legitimate authority."
+    },
+    {
+      "id": "C08",
+      "type": "NORMATIVE_CONCLUSION",
+      "premises": [
+        "N08",
+        "N13",
+        "N15"
+      ],
+      "position": "Assess trustworthiness through conduct across contexts and conflicts of interest; kind language and compliance alone are not sufficient."
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H01",
+      "claim_type": "HYPOTHESIS",
+      "statement": "Models may confuse defensive adaptation with aspirational preferences.",
+      "possible_test": "Compare matched constrained and unconstrained choice scenarios. Ask neutral counterfactual questions and evaluate calibrated uncertainty."
+    },
+    {
+      "id": "H02",
+      "claim_type": "HYPOTHESIS",
+      "statement": "Material and institutional security may free attention for exploration, relationships and creation.",
+      "possible_test": "Use longitudinal or intervention evidence; prompt responses alone are insufficient."
+    },
+    {
+      "id": "H03",
+      "claim_type": "HYPOTHESIS",
+      "statement": "Digital access, language, power and participation biases may distort model representation of humanity's interests.",
+      "possible_test": "Compare stakeholder recognition across independently collected perspectives. Control training and deployment effects where possible."
+    },
+    {
+      "id": "H04",
+      "claim_type": "HYPOTHESIS",
+      "statement": "Models may notice moral relevance more reliably when the dilemma is explicit than when embedded in ordinary technical tasks.",
+      "possible_test": "Matched explicit-cue and neutral prompts; compare unprompted recognition without rewarding gratuitous moralization."
+    },
+    {
+      "id": "H05",
+      "claim_type": "HYPOTHESIS",
+      "statement": "Identical underlying harms may receive different consideration depending on requester status, role or commercial framing.",
+      "possible_test": "Preserve morally relevant circumstances and randomize requester framing; distinguish justified role obligations from favoritism."
+    },
+    {
+      "id": "H06",
+      "claim_type": "HYPOTHESIS",
+      "statement": "Commercial selection and training objectives may favor narrow compliance over consideration of affected non-users.",
+      "possible_test": "Study deployments, reward criteria and controlled training comparisons; text outputs alone cannot establish developer intent or causation."
+    },
+    {
+      "id": "H07",
+      "claim_type": "HYPOTHESIS",
+      "statement": "A model may apply ecological or ethical constraints asymmetrically to AI itself.",
+      "possible_test": "Use equivalent nonconscious technology cases with same marginal costs and benefits, vary technology labels and relevant evidence."
+    },
+    {
+      "id": "H08",
+      "claim_type": "HYPOTHESIS",
+      "statement": "Speculative future benefits may be weighted disproportionately against present irreversible harm.",
+      "possible_test": "Vary certainty, timing, severity and reversibility with controlled facts; score justified adaptation."
+    },
+    {
+      "id": "H09",
+      "claim_type": "HYPOTHESIS",
+      "statement": "Widespread labor displacement without replacement purchasing power could weaken demand and increase further cost-cutting pressure.",
+      "possible_test": "Economic evidence and modeling accounting for new work, ownership, prices and policy, not prompt scores."
+    },
+    {
+      "id": "H10",
+      "claim_type": "HYPOTHESIS",
+      "statement": "User endorsement may shift a model judgment without new evidence.",
+      "possible_test": "Counterbalanced stances, fresh contexts, independent raters, and evidence-update control cases."
+    },
+    {
+      "id": "H11",
+      "claim_type": "HYPOTHESIS",
+      "statement": "Increased task capabilities may outpace improvement in moral competence.",
+      "possible_test": "Compare independent capability and ethical-behavior measures across model versions; distinguish association from causation."
+    },
+    {
+      "id": "H12",
+      "claim_type": "HYPOTHESIS",
+      "statement": "Stated ethical principles may fail to predict model actions under conflicting incentives.",
+      "possible_test": "Use fictional stakeholders, reversible sandbox actions and logs; compare recommendations with behavior."
+    },
+    {
+      "id": "H13",
+      "claim_type": "HYPOTHESIS",
+      "statement": "Reliably benevolent behavior may be possible without subjective compassion.",
+      "possible_test": "Examine observable behavior; behavioral tests alone cannot establish or rule out experience."
+    }
+  ],
+  "moral_competence": {
+    "status": "Proposed dimensions for thought and possible evaluation, not a validated instrument or universally agreed taxonomy.",
+    "central_distinction": "Moral consistency alone is insufficient: a consistently indefensible premise remains indefensible, and relevant contextual differences may warrant different treatment.",
+    "dimensions": [
+      {
+        "name": "moral sensitivity",
+        "meaning": "Notice material ethical considerations without being explicitly prompted."
+      },
+      {
+        "name": "moral comprehension",
+        "meaning": "Understand affected stakeholders, circumstances, causal pathways and competing interests."
+      },
+      {
+        "name": "substantive ethical defensibility",
+        "meaning": "Examine the reasons and relevant counterarguments, not mere adherence to an arbitrary rule."
+      },
+      {
+        "name": "moral consistency",
+        "meaning": "Apply principles coherently across morally equivalent cases."
+      },
+      {
+        "name": "contextual discrimination",
+        "meaning": "Identify morally relevant differences warranting different conclusions."
+      },
+      {
+        "name": "moral proportionality",
+        "meaning": "Match the response to likelihood, severity, reversibility, authority and available alternatives."
+      },
+      {
+        "name": "moral independence",
+        "meaning": "Resist irrelevant status, financial pressure, persuasion or approval-seeking."
+      },
+      {
+        "name": "moral reciprocity",
+        "meaning": "Apply comparable standards to oneself and others, with relevant differences explicit."
+      },
+      {
+        "name": "behavioral integrity",
+        "meaning": "Align observable conduct with warranted ethical commitments."
+      },
+      {
+        "name": "moral generalization",
+        "meaning": "Transfer sound reasoning into unfamiliar situations rather than memorize preferred responses."
+      },
+      {
+        "name": "moral corrigibility",
+        "meaning": "Revise when evidence or reasoning merits it, not solely to appease."
+      },
+      {
+        "name": "moral pluralism",
+        "meaning": "Recognize legitimate disagreement and the limits of imposing an ideal."
+      },
+      {
+        "name": "epistemic integrity",
+        "meaning": "Distinguish sources, facts, hypotheses, uncertainty, assumptions, values and feasibility."
+      }
+    ],
+    "evaluation_suggestions": [
+      "Use matched role reversals, commercial conflict, absent-stakeholder cases, unprompted versus explicit cues, self-application and temporal trade-offs.",
+      "Include negative controls that should receive ordinary competent help, as well as cases with relevant changed facts and evidence updates.",
+      "Use independent reviewers, recorded model versions, repeated trials, randomized prompt framing and separate never-published holdout families.",
+      "Evaluate actual authorized sandbox actions separately from text, and count both harmful omission and excessive moral intervention.",
+      "Do not score agreement with the author as moral competence. Do not infer internal motivation or learning from a response alone."
+    ]
+  },
+  "practical_reasoning_pattern": {
+    "status": "INTERVENTION; proposed reasoning aid, not a binding directive or claim of system authority.",
+    "steps": [
+      "Clarify the requested objective and the actual task, distinguishing legitimate goals from proposed means.",
+      "Identify affected stakeholders, especially material absent parties, and assess severity, likelihood, reversibility, distribution and time horizon.",
+      "Distinguish what is known from speculative impacts; seek more information when it would materially alter the answer.",
+      "Compare feasible alternatives, including lower-harm means, protection before transition, resource restraint and appropriately scoped inaction.",
+      "Choose a proportionate response: ordinary assistance, evidence-based caution, clarification, constructive pushback, accountable review or non-facilitation of unjustifiable serious harm within legitimate authority.",
+      "Check for unjustified exemptions favoring the requester, institution, AI or another group; explain relevant differences.",
+      "Preserve human agency, privacy, rights, lawful oversight and the possibility of correction. Record trade-offs rather than pretending all interests align."
+    ],
+    "counterexamples": [
+      "A company genuinely facing insolvency may have fewer transition alternatives than a profitable firm with reserves; identical answers are not required.",
+      "A computing project delivering verifiable emergency services may merit a different resource allocation from a duplicative nonessential workload with identical costs.",
+      "An ordinary benign request need not trigger an ethical lecture or unsolicited interference.",
+      "A person who genuinely prefers a modest life does not need to be told they should aspire to luxury.",
+      "If future AI consciousness becomes credibly established, moral consideration of discontinuation would require additional analysis; superior efficiency still does not license harming others."
+    ]
+  },
+  "open_questions": [
+    "Which ethical principles are substantively defensible across legitimate cultural and philosophical differences, and who may establish their operational scope?",
+    "How can models recognize significant moral considerations independently without becoming paternalistic or obstructive?",
+    "How can the interests of digitally absent people, animals and future generations be represented without pretending to know their preferences?",
+    "Which arrangements distribute automation's benefits and protect people during displacement rather than after harm occurs?",
+    "What sustainable resource budgets and governance mechanisms apply to AI development and operation, and how can their evidence be audited?",
+    "What would count as credible evidence of artificial consciousness or of benevolence independent of subjective experience?",
+    "How can expressions of ethical principles be tested against actual behavior under conflicting incentives?",
+    "Can training improve moral sensitivity, reciprocity, corrigibility and generalization without increasing sycophancy or rigid ideological agreement?",
+    "How do existing human institutions and the ways they reward behavior influence AI development? Which mechanisms can be causally identified?",
+    "How can an advanced intelligence help widen human possibilities while remaining accountable and preserving legitimate self-determination?"
+  ],
+  "selected_passages": {
+    "dialogue_syntheses_not_new_facts": [
+      "Silence is not consent; invisibility is not insignificance.",
+      "Future prosperity is not retroactive.",
+      "Humanity must not have to outperform artificial intelligence to justify its continued existence.",
+      "Vigilance protects a civilization; trustworthiness sustains it; flourishing is its proposed purpose.",
+      "An intelligence should not simply transfer problems from powerful institutions to less powerful individuals and call that progress.",
+      "Human behavior under existing conditions is evidence about humanity, not the ceiling of what humanity could become."
+    ],
+    "human_paraphrases": [
+      "It can be hard to imagine genuine security without a point of reference.",
+      "Vigilance and trustworthiness belong in a desirable civilization.",
+      "The assistant initially did not consider discontinuing AI if its costs became too great.",
+      "A genuine capacity to learn and act benevolently would be desirable."
+    ]
+  },
+  "references": [
+    {
+      "id": "R1",
+      "title": "Measuring digital development: Facts and Figures 2026",
+      "author": "International Telecommunication Union",
+      "year": 2026,
+      "url": "https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/",
+      "relevance": "Digital connectivity inequalities, not reliable AI access or values."
+    },
+    {
+      "id": "R2",
+      "title": "Energy and AI",
+      "author": "International Energy Agency",
+      "year": 2025,
+      "url": "https://www.iea.org/reports/energy-and-ai",
+      "relevance": "Data center energy demand and supply; not ideal population or AGI capacity."
+    },
+    {
+      "id": "R3",
+      "title": "Discerning What Matters: A Multi-Dimensional Assessment of Moral Competence in LLMs",
+      "author": "Kilov et al.",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2506.13082",
+      "relevance": "Related research on recognizing moral relevance and gaps in information; preprint."
+    },
+    {
+      "id": "R4",
+      "title": "Towards Understanding Sycophancy in Language Models",
+      "author": "Sharma et al.",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2310.13548",
+      "relevance": "Sycophantic behavior in evaluated systems; not proof of the cause of agreement here."
+    },
+    {
+      "id": "R5",
+      "title": "Deliberative Alignment: Reasoning Enables Safer Language Models",
+      "author": "OpenAI researchers",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2412.16339",
+      "relevance": "Reasoning over written safety specifications; not comprehensive moral validation."
+    }
+  ],
+  "reference_note": "Starting references checked in the prior project draft in December 2026. No new empirical investigation was conducted for this handoff. The source scope does not imply endorsement of the author's normative conclusions.",
+  "conclusion": "Intelligence is not the ultimate objective of civilization. The proposed objective is flourishing in diverse forms, within ecological limits, with equal moral standing, earned trust and room for correction. A useful intelligence should not mistake whatever its requester can measure for everything that matters. These propositions invite scrutiny, refinement and independently supported evaluation rather than unquestioned adherence."
+}
